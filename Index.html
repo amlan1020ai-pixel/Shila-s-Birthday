@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>🎂 Happy Birthday Shila 🎂</title>
+  <style>
+    body {font-family: Arial, sans-serif; background: #fdf2f8; text-align: center; margin: 0; padding: 0;}
+    h1, h2, p {margin: 10px;}
+    .hidden {display: none;}
+    .card {margin: 50px auto; padding: 20px; max-width: 600px; background: #fff; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);}
+    img {max-width: 100%; border-radius: 15px; margin: 10px 0;}
+    .unlock {margin-top: 50px;}
+    input {padding: 10px; border: 1px solid #ccc; border-radius: 8px;}
+    button {padding: 10px 20px; border: none; border-radius: 8px; background: #ec4899; color: #fff; cursor: pointer;}
+    button:hover {background: #db2777;}
+  </style>
+</head>
+<body>
+
+  <div class="unlock">
+    <h2>🔒 Enter Password to Unlock 🎁</h2>
+    <input type="password" id="pw" placeholder="Enter password">
+    <button onclick="unlock()">Unlock</button>
+  </div>
+
+  <div id="content" class="hidden card">
+    <h1>🎉 শুভ জন্মদিন শিলা 🎉</h1>
+    <p>✨ তোমার জন্য ভালোবাসা, আনন্দ আর স্বপ্নের রঙিন দিন কামনা করছি ✨</p>
+    <P> ভালোবাসি শিলা,জীবনের শেষ সূর্যাস্ত তোমার সাথে দেখতে চাই! </P>
+    <img src="https://i.ibb.co/606fWb5c/IMG-20250924-WA0004.jpg" alt="IMG-20250924-WA0004" border="0"></a> alt="Birthday Cake">
+    <p>💌 "শ্রীমতি শিলা, তুমি আমাদের জীবনের সবচেয়ে সুন্দর উপহার" 💌</p>
+    <P> "শ্রীমতি শিলা, তেমন  যোগ্য মনে করলে ভালোবেসে আগলে রেখো"</p>
+    <iframe width="100%" height="315" src="https://www.youtube.com/embed/2Vv-BfVoq4g" 
+      title="Birthday Song" frameborder="0" allowfullscreen></iframe>
+    
+    <p>🎂 আসো আজকের দিনটা শুধু হাসি আর খুশিতে ভরে যাক! 🎂</p>
+  </div>
+
+  <script>
+    function unlock(){
+      let pw = document.getElementById('pw').value;
+      if(pw === "LoveU"){   // ✅ এখানে তুমি শিলার জন্য পাসওয়ার্ড সেট করবে
+        document.querySelector('.unlock').classList.add('hidden');
+        document.getElementById('content').classList.remove('hidden');
+      } else {
+        alert("❌ ভুল পাসওয়ার্ড!");
+      }
+    }
+  </script>
+</body>
+</html>
